@@ -1,20 +1,13 @@
-<script setup lang="ts">
-import UserCard from '@/components/UserCard.vue';
+п»ї<script setup lang="ts">
+import UserCard from '../components/UserCard.vue';
 </script>
 
 <template>
-  <div class="contact-page">
-    <h1>Сторінка контактів</h1>
-    <p>Це наша нова сторінка контактів!</p>
+  <div class="p-5">
+    <h1 class="text-2xl font-bold mb-4">РЎС‚РѕСЂС–РЅРєР° РєРѕРЅС‚Р°РєС‚С–РІ</h1>
+    <p>Р¦Рµ РЅР°С€Р° РЅРѕРІР° СЃС‚РѕСЂС–РЅРєР° РєРѕРЅС‚Р°РєС‚С–РІ!</p>
 
     <UserCard username="Student_1" :isActive="true" />
     <UserCard username="Student_2" :isActive="false" />
-
   </div>
 </template>
-
-<style scoped>
-.contact-page {
-  padding: 20px;
-}
-</style>
